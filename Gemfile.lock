@@ -56,6 +56,7 @@ GEM
     logger (1.7.0)
     mini_magick (5.4.0)
       logger
+    mini_portile2 (2.8.9)
     minitest (5.27.0)
     multi_json (1.17.0)
     mustermann (3.0.4)
@@ -63,6 +64,9 @@ GEM
     newrelic_rpm (10.9.1)
       logger
     nio4r (2.7.5)
+    nokogiri (1.19.4)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.4-aarch64-linux-musl)
       racc (~> 1.4)
     nokogiri (1.19.4-arm64-darwin)
@@ -87,7 +91,7 @@ GEM
     puma (8.0.2)
       nio4r (~> 2.0)
     racc (1.8.1)
-    rack (3.2.7)
+    rack (3.2.9)
     rack-protection (4.2.1)
       base64 (>= 0.1.0)
       logger (>= 1.6.0)
