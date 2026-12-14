@@ -5,10 +5,10 @@ require_relative "../lib/version"
 describe "image resizer app", type: :feature do
   let(:image_file) { Rack::Test::UploadedFile.new("spec/fixtures/image_files/#{test_image_file_name}") }
   let(:test_image_file_name) { "test-png-small-314x580px.png" }
+  let(:resized_image_tempfile) { Tempfile.new }
   let(:resized_image_path) do
-    path = Tempfile.new.path
-    File.write(path, last_response.body, binmode: true)
-    path
+    File.write(resized_image_tempfile.path, last_response.body, binmode: true)
+    resized_image_tempfile.path
   end
   let(:resized_image) { MiniMagick::Image.new(resized_image_path) }
 
